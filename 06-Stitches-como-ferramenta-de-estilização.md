@@ -55,7 +55,7 @@ Basicamente o Stitches é uma biblioteca de super leve e de alto desempenho com 
     }
   ``` 
 
-- Outra configuração relevante que vou fazer aqui, e utilizar a propriedade `themeMap`, para remapear a referencia de uma propriedade para um token especifico. Que neste caso vou atribuir o token de `space`(_que possuí valores um pouco mais genericos_)
+- Outra configuração relevante do stitches, que vou fazer aqui, e utilizar a propriedade `themeMap`, para remapear a referencia de uma propriedade para um token especifico. Que neste caso vou atribuir o token de `space`(_que possuí valores um pouco mais genericos_)
 
   [Ver na documentação](https://stitches.dev/docs/api#thememap)
 
